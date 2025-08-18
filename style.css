@@ -1,0 +1,125 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+      font-family: "Outfit", sans-serif;
+}
+.container{
+    background-color: hsl(216, 50%, 16%);
+    height: 490px;
+    width: 300px;
+    border-radius: 15px;
+}
+.image img{
+    height: 250px;
+    width: 260px;
+    position: relative;
+    top: 16px;
+    left: 20px;
+    border-radius: 13px;
+}
+.eye img{
+    background-color: hsl(178, 100%, 50%,60%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 136px;
+    left: 640px;
+     height: 250px;
+    width: 260px;
+    border-radius: 13px;
+    opacity: 0;
+    transition: 0.5s;
+}
+.eye img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-92%);
+}
+.eye :hover{
+    opacity: 1;
+    cursor: pointer;
+}
+.content{
+    color: hsl(0, 0%, 100%);
+    font-size: 14px;
+    position: relative;
+    left: 22px;
+    top: 10px;
+}
+.content :hover{
+    color: hsl(178, 100%, 50%);
+}
+.content p{
+    font-size: 14px;
+    color: hsl(215, 51%, 70%);
+}
+.number{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+.eth img{
+    height: 15px;
+    position: relative;
+    top: 10px;
+}
+.days img{
+    height: 15px;
+    position: relative;
+    top: 10px;
+}
+.eth h4{
+    font-size: 14px;
+    margin: 10px;
+    color: hsl(178, 100%, 50%);
+}
+.days p{
+    font-size: 14px;
+    margin: 10px;
+    position: relative;
+    top: -2px;
+    color: hsl(215, 51%, 70%);
+}
+.eth{
+    display: flex;
+}
+.days{
+    display: flex;
+    position: relative;
+    left: 10px;
+}
+.footer{
+    display: flex;
+}
+hr{
+  position: relative;
+  bottom: 10px;
+}
+.footer img{
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 50%;
+    position: relative;
+    left: 20px;
+    top: -2px;
+}
+.footer p{
+    font-size: 14px;
+    position: relative;
+    left: 30px;
+    top: -12px;
+    color: hsl(215, 51%, 70%);
+}
+.footer span{
+    color: hsl(0, 0%, 100%);
+}
+.footer p :hover{
+    color: hsl(178, 100%, 50%);
+}
